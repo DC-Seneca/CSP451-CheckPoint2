@@ -12,22 +12,46 @@
 
     <!-- Feature branch: feature/user-authentication expands this -->
     <form id="loginForm" class="card" autocomplete="on">
+      
       <label>
         Email
-        <input type="email" id="email" name="email" placeholder="you@example.com" required />
+        <input
+          type="email"
+          id="email"
+          name="email"
+          placeholder="you@example.com"
+          required
+          autofocus
+        />
       </label>
 
       <label>
         Password
-        <input type="password" id="password" name="password" placeholder="••••••••" required minlength="6" />
+        <input
+          type="password"
+          id="password"
+          name="password"
+          placeholder="••••••••"
+          required
+          minlength="6"
+        />
+        <small class="muted">Minimum 6 characters</small>
       </label>
 
       <button type="submit">Sign in</button>
-      <p id="message" class="muted"><div id="formError" style="margin-bottom:10px; color:#b00020; font-weight:600;"></div>
-</p>
+
+      <!-- Error + status messages -->
+      <div
+        id="formError"
+        style="margin-top:10px; color:#b00020; font-weight:600;"
+      ></div>
+
+      <p id="message" class="muted"></p>
     </form>
 
     <p><a href="/">← Back</a></p>
+
+    <!-- Client-side auth logic -->
     <script src="/login.js"></script>
   </main>
 </body>
