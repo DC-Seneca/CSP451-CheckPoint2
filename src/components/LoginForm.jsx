@@ -5,6 +5,7 @@ const LoginForm = () => {
   const [password, setPassword] = useState('');
   const [errors, setErrors] = useState({});
 
+  // Validates email and password inputs
   const validate = () => {
     const newErrors = {};
     if (!email) newErrors.email = 'Email is required';
@@ -29,7 +30,7 @@ const LoginForm = () => {
 
   return (
     <form onSubmit={handleSubmit}>
-      <h2>Login</h2>
+<h2>Login</h2>
       <div>
         <label>Email:</label>
         <input
@@ -53,6 +54,4 @@ const LoginForm = () => {
   );
 };
 
-
 export default LoginForm;
-
