@@ -41,4 +41,10 @@ To intentionally create a merge conflict, edit the same lines in one of:
 ```bash
 npm test
 npm run lint
+## User Authentication Feature
+
+This feature branch improves the login experience by adding client-side
+validation and user-friendly feedback. Users are notified immediately if
+required fields are missing or invalid, and the submit button is disabled
+during submission to prevent duplicate login requests.
 ```
