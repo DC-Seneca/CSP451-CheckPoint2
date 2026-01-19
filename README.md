@@ -1,4 +1,4 @@
-# CSP451 Web Starter — Week 2 Checkpoint 2
+<img width="855" height="840" alt="image" src="https://github.com/user-attachments/assets/55ff5c31-821e-4513-abea-0631156ce24f" /># CSP451 Web Starter — Week 2 Checkpoint 2
 
 This repository is a **starter template** for practicing:
 - Git branching strategies (GitHub Flow / Git Flow-lite)
@@ -42,3 +42,8 @@ To intentionally create a merge conflict, edit the same lines in one of:
 npm test
 npm run lint
 ```
+
+## Feature: User Authentication
+
+This branch adds a login form component with email and password fields. It includes basic validation, error handling, and form submission logic. The component is built using React and updates the UI with helpful messages when inputs are invalid.
+
