@@ -7,13 +7,15 @@ const { getUsers, createUser } = require("../controllers/usersController");
  * API Routes (feature/api-endpoints)
  */
 
-// Health check
+// GET /api/health
 router.get("/health", (req, res) => {
   res.json({ status: "ok", timestamp: new Date().toISOString() });
 });
 
-// Users endpoints
+// GET /api/users
 router.get("/users", getUsers);
+
+// POST /api/users
 router.post("/users", createUser);
 
 module.exports = router;

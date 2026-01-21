@@ -1,10 +1,10 @@
 /**
  * Users controller (feature/api-endpoints)
- * WHY: keeps route files small and readable.
+ * WHY: keeps route files small and readable and makes testing easier.
  */
 
 function getUsers(req, res) {
-  // Starter stub data (no database required)
+  // Starter stub data (no database required for this assignment)
   const users = [
     { id: 1, name: "Test User", email: "test@example.com" },
     { id: 2, name: "Rajvir", email: "rajvir@example.com" },
@@ -15,16 +15,18 @@ function getUsers(req, res) {
 function createUser(req, res) {
   const { name, email } = req.body || {};
 
-  // Basic validation (enough for assignment)
+  // Basic validation
   if (!name || typeof name !== "string" || name.trim().length < 2) {
     return res.status(400).json({ error: "Name is required (min 2 characters)." });
   }
-  const emailOk = typeof email === "string" && /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email.trim());
+
+  const emailOk =
+    typeof email === "string" && /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email.trim());
   if (!emailOk) {
     return res.status(400).json({ error: "Valid email is required." });
   }
 
-  // Simulated created record
+  // Simulated created user record
   const created = {
     id: Date.now(),
     name: name.trim(),
@@ -34,7 +36,4 @@ function createUser(req, res) {
   return res.status(201).json({ user: created });
 }
 
-module.exports = {
-  getUsers,
-  createUser,
-};
+module.exports = { getUsers, createUser };
