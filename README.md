@@ -51,3 +51,8 @@ to allow development without a database dependency.
 Example endpoint:
 GET /api/users
 
+## Application Description
+
+This application provides REST API endpoints
+structured using controllers and routes.
+
