@@ -1,5 +1,11 @@
 /**
  * Auth branch: validation + UX improvements
+ *
+ * WHY this exists:
+ * - Prevents invalid email/password before sending to backend
+ * - Improves user experience with instant feedback
+ * - Reduces unnecessary server requests
+ * - Matches real-world authentication UX patterns
  */
 
 const form = document.getElementById("loginForm");
