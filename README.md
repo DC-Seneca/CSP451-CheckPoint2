@@ -42,3 +42,9 @@ To intentionally create a merge conflict, edit the same lines in one of:
 npm test
 npm run lint
 ```
+## User Authentication
+
+This feature improves the login form by adding controlled inputs,
+validation, and client-side feedback. State is used to manage form
+data so validation can occur before submission.
+
