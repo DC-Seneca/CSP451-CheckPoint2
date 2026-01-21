@@ -1,3 +1,4 @@
+// This module is separated to centralize DB logic, improve reuse, and simplify testing.
 /**
  * Database connection module (feature/database-connection)
  *
