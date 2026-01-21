@@ -9,7 +9,7 @@ const { getUsers, createUser } = require("../controllers/usersController");
 
 // GET /api/health
 router.get("/health", (req, res) => {
-  res.json({ status: "ok", timestamp: new Date().toISOString() });
+  res.status(200).json({ status: "ok", timestamp: new Date().toISOString() });
 });
 
 // GET /api/users
