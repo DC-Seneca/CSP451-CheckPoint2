@@ -42,3 +42,12 @@ To intentionally create a merge conflict, edit the same lines in one of:
 npm test
 npm run lint
 ```
+## API Endpoints
+
+REST API endpoints are organized using routes and controllers to
+support scalability and future feature expansion. Mock data is used
+to allow development without a database dependency.
+
+Example endpoint:
+GET /api/users
+
