@@ -14,12 +14,32 @@
     <form id="loginForm" class="card" autocomplete="on">
       <label>
         Email
-        <input type="email" id="email" name="email" placeholder="you@example.com" required />
+        <input
+          type="email"
+          id="email"
+          name="email"
+          placeholder="you@example.com"
+          required
+        />
       </label>
+      <div id="emailError" class="error"></div>
 
       <label>
         Password
-        <input type="password" id="password" name="password" placeholder="••••••••" required minlength="6" />
+        <input
+          type="password"
+          id="password"
+          name="password"
+          placeholder="••••••••"
+          required
+          minlength="8"
+        />
+      </label>
+      <div id="passwordError" class="error"></div>
+
+      <label class="muted" style="display:flex; align-items:center; gap:8px; margin-top:10px;">
+        <input type="checkbox" id="showPassword" />
+        Show password
       </label>
 
       <button type="submit">Sign in</button>
@@ -31,3 +51,4 @@
   </main>
 </body>
 </html>
+
