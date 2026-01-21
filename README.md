@@ -48,3 +48,8 @@ This feature improves the login form by adding controlled inputs,
 validation, and client-side feedback. State is used to manage form
 data so validation can occur before submission.
 
+## Application Description
+
+This application includes a user authentication feature
+that improves login validation and user feedback.
+
