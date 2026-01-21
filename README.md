@@ -42,3 +42,9 @@ To intentionally create a merge conflict, edit the same lines in one of:
 npm test
 npm run lint
 ```
+## Database Connection
+
+This module centralizes database connection logic to allow future
+changes without modifying application code. Environment variables
+are used to protect sensitive credentials.
+
