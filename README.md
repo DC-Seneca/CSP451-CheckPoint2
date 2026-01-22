@@ -42,3 +42,9 @@ To intentionally create a merge conflict, edit the same lines in one of:
 npm test
 npm run lint
 ```
+# CSP451 CheckPoint2
+# CSP451 CheckPoint2
+Features:
+- User Authentication added with login route
+- Database connection module added
+
