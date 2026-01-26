@@ -4,7 +4,11 @@ const path = require("path");
 const { router: apiRouter } = require("./routes/api");
 const { router: viewRouter } = require("./routes/views");
 
+const { connectDatabase } = require("./db/connection");
+
 const app = express();
+
+connectDatabase();
 
 // Body parsing
 app.use(express.json());
